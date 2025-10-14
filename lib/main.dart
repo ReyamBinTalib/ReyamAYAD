@@ -106,7 +106,7 @@ class _TasbeehScreenState extends State<TasbeehScreen> {
 
             SizedBox(height: 50),
 
-            // زر إعادة التعيين
+
             ElevatedButton(
               onPressed: resetCounter,
               style: ElevatedButton.styleFrom(
